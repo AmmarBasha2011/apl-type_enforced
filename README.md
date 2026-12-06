@@ -24,7 +24,7 @@ pip install type_enforced
 
 ## الكلمات اللي بتضيفها
 
-**23 عنصراً عربياً** (الدوال: 23، الثوابت: 0).
+**20 عنصراً عربياً** (الدوال: 20، الثوابت: 0).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -38,9 +38,6 @@ pip install type_enforced
 | `نوع_ينفورسيد_سبيسياليزيد_هل_سيمبل_نوع` | `type_enforced.specialized.is_simple_type` | دالة |
 | `نوع_ينفورسيد_سبيسياليزيد_هل_كالابل_نوع` | `type_enforced.specialized.is_callable_type` | دالة |
 | `نوع_ينفورسيد_سبيسياليزيد_هل_ونينيتياليزيد_كلاس_نوع` | `type_enforced.specialized.is_uninitialized_class_type` | دالة |
-| `نوع_ينفورسيد_كب_فاست_استدعاء` | `type_enforced.cpp.FastCall` | دالة |
-| `نوع_ينفورسيد_كب_فاليداتور` | `type_enforced.cpp.Validator` | دالة |
-| `نوع_ينفورسيد_كب_فاليداتور_فاليدات` | `type_enforced.cpp.Validator.validate` | دالة |
 | `نوع_ينفورسيد_وتيلس_بارتيال` | `type_enforced.utils.Partial` | دالة |
 | `نوع_ينفورسيد_وتيلس_جينيريك_كونسترينت` | `type_enforced.utils.GenericConstraint` | دالة |
 | `نوع_ينفورسيد_وتيلس_ديب_ميرج` | `type_enforced.utils.DeepMerge` | دالة |
