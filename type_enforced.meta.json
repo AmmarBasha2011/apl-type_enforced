@@ -1,0 +1,25 @@
+{
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "نوع_ينفورسيد_كب_فاست_استدعاء",
+   "path": "type_enforced.cpp.FastCall"
+  },
+  {
+   "name": "نوع_ينفورسيد_كب_فاليداتور",
+   "path": "type_enforced.cpp.Validator"
+  },
+  {
+   "name": "نوع_ينفورسيد_كب_فاليداتور_فاليدات",
+   "path": "type_enforced.cpp.Validator.validate"
+  }
+ ],
+ "words_after": 20,
+ "funcs": 20,
+ "consts": 0,
+ "import_modules": [
+  "type_enforced",
+  "type_enforced.enforcer",
+  "type_enforced.specialized",
+  "type_enforced.utils"
+ ]
+}
