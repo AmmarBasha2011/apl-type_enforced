@@ -19,9 +19,6 @@ TYPE_ENFORCED_FUNCS = {
     "نوع_ينفورسيد_سبيسياليزيد_هل_سيمبل_نوع": "type_enforced.specialized.is_simple_type",
     "نوع_ينفورسيد_سبيسياليزيد_هل_كالابل_نوع": "type_enforced.specialized.is_callable_type",
     "نوع_ينفورسيد_سبيسياليزيد_هل_ونينيتياليزيد_كلاس_نوع": "type_enforced.specialized.is_uninitialized_class_type",
-    "نوع_ينفورسيد_كب_فاست_استدعاء": "type_enforced.cpp.FastCall",
-    "نوع_ينفورسيد_كب_فاليداتور": "type_enforced.cpp.Validator",
-    "نوع_ينفورسيد_كب_فاليداتور_فاليدات": "type_enforced.cpp.Validator.validate",
     "نوع_ينفورسيد_وتيلس_بارتيال": "type_enforced.utils.Partial",
     "نوع_ينفورسيد_وتيلس_جينيريك_كونسترينت": "type_enforced.utils.GenericConstraint",
     "نوع_ينفورسيد_وتيلس_ديب_ميرج": "type_enforced.utils.DeepMerge",
@@ -37,7 +34,7 @@ TYPE_ENFORCED_FUNCS = {
 TYPE_ENFORCED_CONSTS = {
 }
 
-IMPORT_MODULES = ['type_enforced', 'type_enforced.cpp', 'type_enforced.enforcer', 'type_enforced.specialized', 'type_enforced.utils']
+IMPORT_MODULES = ["type_enforced", "type_enforced.enforcer", "type_enforced.specialized", "type_enforced.utils"]
 IMPORT_CHECK = r"(?<![\w.])(?:type_enforced)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
