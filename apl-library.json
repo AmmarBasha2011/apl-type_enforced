@@ -3,7 +3,7 @@
  "package": "type_enforced",
  "version": "1.0.0",
  "title": "مكتبة type_enforced للغة APL",
- "description": "مكتبة type_enforced للغة APL. كلمات عربية للغة APL تلف حزمة type_enforced.",
+ "description": "فرض تلميحات الأنواع وقت التنفيذ بأسماء عربية: الدوال والأصناف.",
  "entry": "type_enforced_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
